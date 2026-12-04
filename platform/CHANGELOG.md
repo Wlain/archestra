@@ -1,5 +1,38 @@
 # Changelog
 
+## [1.4.45](https://github.com/archestra-ai/archestra/compare/platform-v1.4.44...platform-v1.4.45) (2026-12-04)
+
+
+### Bug Fixes
+
+* **agent-runtime:** continue a run on a new build of its Agent's own image (backport release/1.4) ([#11592](https://github.com/archestra-ai/archestra/issues/11592)) ([d610daa](https://github.com/archestra-ai/archestra/commit/d610daa4e68aab3db740b2e05cb932cac8c61d3f))
+* **agent-runtime:** wait for a starting pod before steering a run (backport release/1.4) ([#11627](https://github.com/archestra-ai/archestra/issues/11627)) ([24ef0e7](https://github.com/archestra-ai/archestra/commit/24ef0e7621af45a3d0c335e6694ef9b707d62cdd))
+* **agents:** hide the empty All agents section when every agent is pinned (backport release/1.4) ([#11628](https://github.com/archestra-ai/archestra/issues/11628)) ([2c10e9c](https://github.com/archestra-ai/archestra/commit/2c10e9c7957135c5154e92c2368336ed66c9c9e8))
+* **chatops:** ask to resend instead of failing when a pod restarts mid-reply (backport release/1.4) ([#11611](https://github.com/archestra-ai/archestra/issues/11611)) ([13a0d30](https://github.com/archestra-ai/archestra/commit/13a0d30b412b1fc42672f70783b3a9299a8ebdbd))
+* **frontend:** hide Slack connection summary while bots load (backport release/1.4) ([#11626](https://github.com/archestra-ai/archestra/issues/11626)) ([f543383](https://github.com/archestra-ai/archestra/commit/f543383f6c424aa9a0f36b65db1b055ccd0c06fa))
+* **frontend:** support drag-and-drop agent icons ([#11603](https://github.com/archestra-ai/archestra/issues/11603)) (backport release/1.4) ([#11605](https://github.com/archestra-ai/archestra/issues/11605)) ([1760965](https://github.com/archestra-ai/archestra/commit/1760965d61c4c04e8a8c3f31b1cba8caf7140d00))
+* **frontend:** wrap long label badges inside the labels tooltip (backport release/1.4) ([#11607](https://github.com/archestra-ai/archestra/issues/11607)) ([24e7713](https://github.com/archestra-ai/archestra/commit/24e7713ad199c4a3341913f645e19d8136100142))
+* **helm:** drain GKE load balancer connections for the pods' request drain (backport release/1.4) ([#11619](https://github.com/archestra-ai/archestra/issues/11619)) ([dd1809e](https://github.com/archestra-ai/archestra/commit/dd1809eaf40216b0eb344bc159621fd2987caf49))
+* **mcp:** label agents and gateways in server usage (backport release/1.4) ([#11588](https://github.com/archestra-ai/archestra/issues/11588)) ([ea837a3](https://github.com/archestra-ai/archestra/commit/ea837a3de8b64f7b4129538a6b606af315d8689c))
+* **projects:** keep pin and unpin on the projects list and confirm them (backport release/1.4) ([#11615](https://github.com/archestra-ai/archestra/issues/11615)) ([6f5ddf7](https://github.com/archestra-ai/archestra/commit/6f5ddf79376c9aa2fc2e87579a4fff1da0ffd0cd))
+* **rbac:** list custom roles to every caller who can read roles (backport release/1.4) ([#11602](https://github.com/archestra-ai/archestra/issues/11602)) ([143ab3c](https://github.com/archestra-ai/archestra/commit/143ab3c1bbe72a421e9a42e278f648149598e1ff))
+* **slack:** drop replies to rapidly deleted messages (backport release/1.4) ([#11629](https://github.com/archestra-ai/archestra/issues/11629)) ([b98ad55](https://github.com/archestra-ai/archestra/commit/b98ad55de6ca2ee01f9f09f3318f5f6b03ac633b))
+
+
+### Performance Improvements
+
+* **openappa:** skip the label read when a dispatch appended nothing (backport release/1.4) ([#11612](https://github.com/archestra-ai/archestra/issues/11612)) ([81813fe](https://github.com/archestra-ai/archestra/commit/81813fe6c6b27179e779b6d136ec14439e3ad443))
+
+
+### Dependencies
+
+* bump the rust-dependencies group in /platform/archestra-rs with 2 updates ([#11600](https://github.com/archestra-ai/archestra/issues/11600)) ([4b03f22](https://github.com/archestra-ai/archestra/commit/4b03f220fa2bab348a6f6f84c953f4300d40f370))
+
+
+### Miscellaneous Chores
+
+* update client versions (release/1.4) ([#11631](https://github.com/archestra-ai/archestra/issues/11631)) ([7fb7f1e](https://github.com/archestra-ai/archestra/commit/7fb7f1e6402d3789626de5cc2f6746179b1e0b56))
+
 ## [1.4.44](https://github.com/archestra-ai/archestra/compare/platform-v1.4.43...platform-v1.4.44) (2026-12-03)
 
 
