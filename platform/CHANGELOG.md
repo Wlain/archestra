@@ -1,5 +1,53 @@
 # Changelog
 
+## [1.5.0-rc.50](https://github.com/archestra-ai/archestra/compare/platform-v1.5.0-rc.49...platform-v1.5.0-rc.50) (2026-12-04)
+
+
+### Features
+
+* **dev-feedback:** hand a UI feedback comment to the channel's agent as its author ([#11580](https://github.com/archestra-ai/archestra/issues/11580)) ([383da26](https://github.com/archestra-ai/archestra/commit/383da263273b2af711ace522640170244f363fc4))
+* **guardrails:** track yell agents and filter reports by agent and user ([#11632](https://github.com/archestra-ai/archestra/issues/11632)) ([2e0bf8a](https://github.com/archestra-ai/archestra/commit/2e0bf8aeb77a5488ede6c429752c0abd4ff35052))
+* internal rooms, off by default ([#11610](https://github.com/archestra-ai/archestra/issues/11610)) ([ba24f35](https://github.com/archestra-ai/archestra/commit/ba24f35e0a51b9d2c0e2f119917d1890af5d1991))
+
+
+### Bug Fixes
+
+* **agent-runtime:** continue a run on a new build of its Agent's own image ([#11585](https://github.com/archestra-ai/archestra/issues/11585)) ([d86e600](https://github.com/archestra-ai/archestra/commit/d86e600923879741b537438afcef19534442109b))
+* **agent-runtime:** keep Grok runs alive through quota and rollout refusals ([#11581](https://github.com/archestra-ai/archestra/issues/11581)) ([54c8c21](https://github.com/archestra-ai/archestra/commit/54c8c2141561d9bb55f7eb5e17f596fb08ea36f9))
+* **agent-runtime:** wait for a starting pod before steering a run ([#11614](https://github.com/archestra-ai/archestra/issues/11614)) ([56b760d](https://github.com/archestra-ai/archestra/commit/56b760d1a949e0747f306880845e3a53f8c55fd9))
+* **agents:** hide the empty All agents section when every agent is pinned ([#11621](https://github.com/archestra-ai/archestra/issues/11621)) ([faaf689](https://github.com/archestra-ai/archestra/commit/faaf6894cce44480ba27315cff2848f17e28d441))
+* **backend:** answer 400 instead of 500 for URL fields that are not URLs ([#11634](https://github.com/archestra-ai/archestra/issues/11634)) ([43222e0](https://github.com/archestra-ai/archestra/commit/43222e0e27fab562c3b9b70f6038f3d111ce083b))
+* **chatops:** ask to resend instead of failing when a pod restarts mid-reply ([#11608](https://github.com/archestra-ai/archestra/issues/11608)) ([67035ac](https://github.com/archestra-ai/archestra/commit/67035ac105c7aa5e833713c8bcdea36dfe2f09f9))
+* **chatops:** keep foreground Stop from canceling delegated agent runs ([#11620](https://github.com/archestra-ai/archestra/issues/11620)) ([ba24134](https://github.com/archestra-ai/archestra/commit/ba241342d3b9f5ce16fddbb3b03febb3bd366fa8))
+* **dev-feedback:** keep dialogs and popovers open while commenting on them ([#11587](https://github.com/archestra-ai/archestra/issues/11587)) ([e667951](https://github.com/archestra-ai/archestra/commit/e667951535f2e96d841495ae0b6bf5e4afb3ad77))
+* **frontend:** hide Slack connection summary while bots load ([#11623](https://github.com/archestra-ai/archestra/issues/11623)) ([eec48a4](https://github.com/archestra-ai/archestra/commit/eec48a4f08d7234f64926814dfbc0e40d1ba86ec))
+* **frontend:** support drag-and-drop agent icons ([#11603](https://github.com/archestra-ai/archestra/issues/11603)) ([4b902ca](https://github.com/archestra-ai/archestra/commit/4b902caf66c5fef26a67e9a8295e70f01c9d1cfc))
+* **frontend:** wrap long label badges inside the labels tooltip ([#11604](https://github.com/archestra-ai/archestra/issues/11604)) ([0d060ee](https://github.com/archestra-ai/archestra/commit/0d060ee822a71aca6b653f2028f3576ce208edbb))
+* **guardrails:** stop blocking Grok sessions on background command output ([#11544](https://github.com/archestra-ai/archestra/issues/11544)) ([f7c79c5](https://github.com/archestra-ai/archestra/commit/f7c79c5b235014e955823890852afa2ffd88fc8a))
+* **helm:** drain GKE load balancer connections for the pods' request drain ([#11617](https://github.com/archestra-ai/archestra/issues/11617)) ([f7cf34a](https://github.com/archestra-ai/archestra/commit/f7cf34a08284730520c7e80926df9afd59af4e67))
+* **llm-limits:** show usage on two lines instead of three ([#11622](https://github.com/archestra-ai/archestra/issues/11622)) ([06768d0](https://github.com/archestra-ai/archestra/commit/06768d037a75888ae3eb1777e9539deed29fc6fe))
+* **mcp:** label agents and gateways in server usage ([#11584](https://github.com/archestra-ai/archestra/issues/11584)) ([6816163](https://github.com/archestra-ai/archestra/commit/68161635f59ec42b233fb9cd63c34fac8916a805))
+* **projects:** keep pin and unpin on the projects list and confirm them ([#11613](https://github.com/archestra-ai/archestra/issues/11613)) ([84175c8](https://github.com/archestra-ai/archestra/commit/84175c88a324d486a4182949665d75fd8b4fe999))
+* **rbac:** list custom roles to every caller who can read roles ([#11593](https://github.com/archestra-ai/archestra/issues/11593)) ([4dc8d76](https://github.com/archestra-ai/archestra/commit/4dc8d763322ea52c1ce536cb248b240ced64388e))
+* **slack:** drop replies to rapidly deleted messages ([#11618](https://github.com/archestra-ai/archestra/issues/11618)) ([faa13db](https://github.com/archestra-ai/archestra/commit/faa13db7f6070e4d5941ddd24894693a8d662636))
+
+
+### Performance Improvements
+
+* **openappa:** skip the label read when a dispatch appended nothing ([#11609](https://github.com/archestra-ai/archestra/issues/11609)) ([8e8268a](https://github.com/archestra-ai/archestra/commit/8e8268a37b07f4013f28f218baf94a7fb509e9d5))
+
+
+### Dependencies
+
+* bump the rust-dependencies group in /platform/archestra-rs with 3 updates ([#11596](https://github.com/archestra-ai/archestra/issues/11596)) ([0a42ae9](https://github.com/archestra-ai/archestra/commit/0a42ae9ec35f0c2b5c8b0ee90ff05859de88596b))
+
+
+### Miscellaneous Chores
+
+* **backend:** regenerate stale tool search texts ([#11606](https://github.com/archestra-ai/archestra/issues/11606)) ([52bb6c4](https://github.com/archestra-ai/archestra/commit/52bb6c4ed46a4e67cbd0b17f2cf5f5954fd9f730))
+* internal page copy ([#11639](https://github.com/archestra-ai/archestra/issues/11639)) ([cd41f51](https://github.com/archestra-ai/archestra/commit/cd41f518bdaeabe722d14cdfb202789f5ff2fabc))
+* update client versions ([#11630](https://github.com/archestra-ai/archestra/issues/11630)) ([a42bc6d](https://github.com/archestra-ai/archestra/commit/a42bc6d05530f09be5d2a9d9631efcd23ac7609c))
+
 ## [1.5.0-rc.49](https://github.com/archestra-ai/archestra/compare/platform-v1.5.0-rc.48...platform-v1.5.0-rc.49) (2026-12-03)
 
 
